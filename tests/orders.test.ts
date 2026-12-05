@@ -20,4 +20,8 @@ describe('applyDiscount', () => {
     const order = await applyDiscount(orderId, 10);
     expect(order.total).toBe(90);
   });
+
+  test('rejects an unknown order', async () => {
+    await expect(applyDiscount(999999, 10)).rejects.toThrow('not found');
+  });
 });
