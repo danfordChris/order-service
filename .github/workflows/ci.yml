@@ -27,7 +27,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: npm
       - run: npm ci
       - run: npx prisma generate
       - run: npx prisma migrate deploy
       - run: npm test
+
+      # Repeat the suite to prove it is stable. Not a retry: any failure fails the job.
+      - name: Repeat integration tests 20x
+        run: npm run test:loop -- 20
+
+      - name: Stress the HTTP endpoint (50 x 2 concurrent)
+        run: |
+          npm run build
+          npm run seed
+          npm start &
+          npx --yes wait-on@8 tcp:127.0.0.1:3000 -t 30000
+          STRESS_ITERATIONS=50 STRESS_CONCURRENCY=2 npm run test:stress
