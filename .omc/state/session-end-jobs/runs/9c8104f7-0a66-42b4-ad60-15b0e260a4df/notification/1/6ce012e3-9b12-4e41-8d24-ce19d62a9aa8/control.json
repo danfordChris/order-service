@@ -1,0 +1,13 @@
+{
+  "jobId": "9c8104f7-0a66-42b4-ad60-15b0e260a4df",
+  "action": "notification",
+  "attempt": 1,
+  "runnerNonce": "6ce012e3-9b12-4e41-8d24-ce19d62a9aa8",
+  "ownerNonce": "1bc422d4-b4b5-43ab-a4ba-e2ddbc1752ab",
+  "runner": {
+    "pid": 79493,
+    "processStartIdentity": "1796483768000"
+  },
+  "deadlineAt": "2026-12-05T15:16:10.681Z",
+  "idempotencyKey": "8d383a3dc3d2d766412311d91246461873515a92bbe67d19f5603a16dd1aa074"
+}
