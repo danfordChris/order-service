@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "jobId": "9c8104f7-0a66-42b4-ad60-15b0e260a4df",
+  "sessionId": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+  "scopeKey": "b15140c836e152aa1930fe05e04a0777fefd0a9802f6aa41c759bda0a45d9331",
+  "revision": 54,
+  "createdAt": "2026-12-05T15:15:37.798Z",
+  "updatedAt": "2026-12-05T15:16:08.912Z",
+  "producerGraceExpiresAt": "2026-12-05T15:16:07.799Z",
+  "bestEffortDeadlineAt": "2026-12-05T15:16:58.799Z",
+  "producers": {
+    "core": {
+      "state": "sealed",
+      "intentKey": "cc7339aa462492b2b576eb6c201a23b4a68c84525ad1937ad19bc8faad642de0",
+      "payloadDigest": "cc7339aa462492b2b576eb6c201a23b4a68c84525ad1937ad19bc8faad642de0",
+      "sealedAt": "2026-12-05T15:16:08.117Z",
+      "sealedBy": "recovery"
+    },
+    "wiki": {
+      "state": "no-op",
+      "sealedAt": "2026-12-05T15:15:37.812Z",
+      "sealedBy": "wiki-producer"
+    }
+  },
+  "actions": {
+    "foreground-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "aa0b9ef38f2ff82895362722defe822daab3ec22c5078730a4f440784df63994",
+      "payload": {
+        "transcriptPath": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+        "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+        "reason": "other",
+        "input": {
+          "session_id": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+          "transcript_path": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+          "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+          "scratchpad_dir": "/private/tmp/claude-501/s/404659336021/scratchpad",
+          "prompt_id": "f0018715-c784-48b7-99f0-7eb1de6bef7e",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+          "ended_at": "2026-12-05T15:16:08.020Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-05T15:16:07.877Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "a70756d9-913f-4413-bf03-cb8dcd945e4f",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-05T15:16:17.800Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-05T15:16:08.109Z"
+    },
+    "wiki-capture": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 0,
+      "idempotencyKey": "346bcdb394512808952501c7e068d08de3ddb124e6206f52e2bc860d87bf39ee",
+      "payload": {
+        "transcriptPath": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+        "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+        "reason": "other",
+        "input": {
+          "session_id": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+          "transcript_path": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+          "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+          "scratchpad_dir": "/private/tmp/claude-501/s/404659336021/scratchpad",
+          "prompt_id": "f0018715-c784-48b7-99f0-7eb1de6bef7e",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 9000,
+      "completedAt": "2026-12-05T15:15:37.812Z"
+    },
+    "team-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "ad529db7e5d9f60e64c35b69df6949b40edd6ede2002daf04ccdc1714027f13e",
+      "payload": {
+        "transcriptPath": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+        "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+        "reason": "other",
+        "input": {
+          "session_id": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+          "transcript_path": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+          "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+          "scratchpad_dir": "/private/tmp/claude-501/s/404659336021/scratchpad",
+          "prompt_id": "f0018715-c784-48b7-99f0-7eb1de6bef7e",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+          "ended_at": "2026-12-05T15:16:08.020Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-05T15:16:08.135Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "8d62aad5-9441-4c25-8187-0c1212896f67",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-05T15:16:17.800Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-05T15:16:08.250Z"
+    },
+    "python-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "c184e06334821b730647c4c93152182a8abea0f04cd9d730365f41a908084c62",
+      "payload": {
+        "transcriptPath": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+        "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+        "reason": "other",
+        "input": {
+          "session_id": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+          "transcript_path": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+          "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+          "scratchpad_dir": "/private/tmp/claude-501/s/404659336021/scratchpad",
+          "prompt_id": "f0018715-c784-48b7-99f0-7eb1de6bef7e",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+          "ended_at": "2026-12-05T15:16:08.020Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-05T15:16:08.265Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "89168d47-cce1-4a00-a895-27787882edc5",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-05T15:16:17.800Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-05T15:16:08.382Z"
+    },
+    "reply-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "7bce55c2173ed5709eb380dcc3fd2e78525049e4a53911d13a258458a55157fc",
+      "payload": {
+        "transcriptPath": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+        "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+        "reason": "other",
+        "input": {
+          "session_id": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+          "transcript_path": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+          "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+          "scratchpad_dir": "/private/tmp/claude-501/s/404659336021/scratchpad",
+          "prompt_id": "f0018715-c784-48b7-99f0-7eb1de6bef7e",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-05T15:16:08.399Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "b531dba9-1be1-41e2-b560-ee753900d1aa",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-05T15:16:17.800Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-05T15:16:08.510Z"
+    },
+    "callback": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "8ce0637ccd5c2d296f83d7fd71434d9bf8ae7920cf5a6705559d8e604a514877",
+      "payload": {
+        "transcriptPath": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+        "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+        "reason": "other",
+        "input": {
+          "session_id": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+          "transcript_path": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+          "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+          "scratchpad_dir": "/private/tmp/claude-501/s/404659336021/scratchpad",
+          "prompt_id": "f0018715-c784-48b7-99f0-7eb1de6bef7e",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+          "ended_at": "2026-12-05T15:16:08.020Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-05T15:16:08.526Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "7239ac30-6c3e-4d58-82e7-62e7d885bedb",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-05T15:16:17.800Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-05T15:16:08.632Z"
+    },
+    "notification": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "8d383a3dc3d2d766412311d91246461873515a92bbe67d19f5603a16dd1aa074",
+      "payload": {
+        "transcriptPath": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+        "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+        "reason": "other",
+        "input": {
+          "session_id": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+          "transcript_path": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+          "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+          "scratchpad_dir": "/private/tmp/claude-501/s/404659336021/scratchpad",
+          "prompt_id": "f0018715-c784-48b7-99f0-7eb1de6bef7e",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+          "ended_at": "2026-12-05T15:16:08.020Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-05T15:16:08.649Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "6ce012e3-9b12-4e41-8d24-ce19d62a9aa8",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-05T15:16:17.800Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-05T15:16:08.754Z"
+    },
+    "openclaw": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "aaada86baa7d6463e1e403b1440a00b5b7a7299db27e34b09d622e9929a42e52",
+      "payload": {
+        "transcriptPath": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+        "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+        "reason": "other",
+        "input": {
+          "session_id": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+          "transcript_path": "/Users/danfordchris/.claude/projects/-Users-danfordchris-projects/493c2110-fe06-4ec8-8a3c-71f92dcc16a5.jsonl",
+          "cwd": "/Users/danfordchris/projects/AI-Training/dawn project/order-service",
+          "scratchpad_dir": "/private/tmp/claude-501/s/404659336021/scratchpad",
+          "prompt_id": "f0018715-c784-48b7-99f0-7eb1de6bef7e",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "493c2110-fe06-4ec8-8a3c-71f92dcc16a5",
+          "ended_at": "2026-12-05T15:16:08.020Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-05T15:16:08.771Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "3bd515ef-1ad8-4893-8281-1e64fbe8ec34",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-05T15:16:17.800Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-05T15:16:08.878Z"
+    }
+  },
+  "owner": null,
+  "phase": "complete",
+  "recoverableFailure": {
+    "reason": "actions-settled",
+    "releasedAt": "2026-12-05T15:16:08.894Z",
+    "ownerNonce": "1bc422d4-b4b5-43ab-a4ba-e2ddbc1752ab"
+  },
+  "completion": {
+    "completedAt": "2026-12-05T15:16:08.894Z",
+    "terminalDigest": "8fe16143a8a4447bf0f7ffe41b9cd1a65ee4ba6f3e1071ae7f62423090b58647",
+    "terminalRevision": 53
+  }
+}
