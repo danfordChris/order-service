@@ -1,6 +1,8 @@
 # order-service
 
-Node + Express + Postgres (Prisma). Applies discounts to orders.
+Node + Express + Postgres (Prisma).
+
+The intermittent CI failure in `tests/orders.test.ts` (a lost update in `applyDiscount`) is fixed with an optimistic version-column check. See [RACE_NOTES.md](RACE_NOTES.md) for the cause, the fix and the alternatives that were rejected.
 
 ## Run
 
@@ -10,15 +12,14 @@ Node + Express + Postgres (Prisma). Applies discounts to orders.
     npx prisma migrate deploy
     npm test
 
-## Reproduce
+## Prove stability
 
-    npm run test:loop -- 20          # runs the suite 20x and counts failures (not a retry)
+    npm run test:loop -- 20          # whole suite 20x; any failure fails the loop
 
-## Stress
+## Stress the HTTP endpoint
 
     npm run build && npm run seed
     npm start &                      # listens on :3000
-    STRESS_ITERATIONS=50 npm run test:stress
+    STRESS_ITERATIONS=50 STRESS_CONCURRENCY=2 npm run test:stress
 
-The stress script checks the final total, not just status codes. A lost update
-still returns 200, so status codes alone can't show this bug.
+The stress run fails if any discount reported as successful is missing from the final total.
